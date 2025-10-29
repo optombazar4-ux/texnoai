@@ -11,6 +11,13 @@ export default {
         sm: ".1875rem", /* 3px */
       },
       colors: {
+        // TexnoAI Brand Colors
+        'brand-primary': '#4f46e5',      // Indigo
+        'brand-secondary': '#10b981',    // Green
+        'dark-bg': '#0f172a',            // Slate 900
+        'dark-card': '#1e293b',          // Slate 800
+        'dark-text': '#e2e8f0',          // Slate 200
+        'dark-subtext': '#94a3b8',       // Slate 400
         // Flat / base colors (regular buttons)
         background: "hsl(var(--background) / <alpha-value>)",
         foreground: "hsl(var(--foreground) / <alpha-value>)",
