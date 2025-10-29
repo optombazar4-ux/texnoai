@@ -1,0 +1,437 @@
+🚀 TEXNOAI - To'liq Loyiha Yaratish Prompti
+markdown
+# LOYIHA YARATISH - TEXNOAI WEB SAYT
+
+Men professional AI-powered biznes veb-sayti yaratmoqchiman. Quyidagi talablarga muvofiq 0 dan yaratishingizni so'rayman:
+
+## 📋 TEXNIK STACK
+
+**Frontend:**
+- React 19.2.0 + TypeScript
+- Vite 6.4.1 (build tool)
+- Tailwind CSS (styling)
+- React Router DOM 7.9.4 (routing)
+
+**AI Integration:**
+- Google Gemini AI (@google/genai 1.27.0)
+
+**Additional:**
+- Highlight.js (code syntax highlighting)
+- LocalStorage (data persistence)
+
+## 🎯 LOYIHA TUZILMASI
+
+texnoai/ ├── src/ │ ├── components/ │ │ ├── Header.tsx │ │ ├── Hero.tsx │ │ ├── About.tsx │ │ ├── Services.tsx │ │ ├── Portfolio.tsx │ │ ├── Blog.tsx │ │ ├── News.tsx │ │ ├── Testimonials.tsx │ │ ├── AIAdvisor.tsx │ │ ├── GeminiDemos.tsx │ │ ├── FAQ.tsx │ │ ├── CTA.tsx │ │ ├── Contact.tsx │ │ ├── Footer.tsx │ │ ├── SEO.tsx │ │ ├── ScrollToTop.tsx │ │ ├── PortfolioDetail.tsx │ │ ├── BlogDetail.tsx │ │ └── admin/ │ │ ├── AdminPanel.tsx │ │ ├── AdminDashboard.tsx │ │ ├── Login.tsx │ │ ├── PortfolioManager.tsx │ │ ├── BlogManager.tsx │ │ └── ImageUpload.tsx │ ├── data/ │ │ ├── portfolioData.ts │ │ └── blogData.ts │ ├── services/ │ │ └── geminiService.ts │ ├── utils/ │ │ └── sessionManager.ts │ ├── types.ts │ ├── App.tsx │ ├── index.tsx │ └── index.css ├── public/ │ └── (static files) ├── .env.local (GEMINI_API_KEY) ├── .env.example ├── index.html ├── package.json ├── tsconfig.json ├── vite.config.ts └── README.md
+
+## 🎨 DIZAYN VA TEMA
+
+**Color Scheme (Dark Theme):**
+```javascript
+colors: {
+  'brand-primary': '#4f46e5',      // Indigo
+  'brand-secondary': '#10b981',    // Green
+  'dark-bg': '#0f172a',            // Slate 900
+  'dark-card': '#1e293b',          // Slate 800
+  'dark-text': '#e2e8f0',          // Slate 200
+  'dark-subtext': '#94a3b8',       // Slate 400
+}
+Design Style:
+Modern, minimalist
+Smooth animations
+Responsive (mobile-first)
+Glassmorphism effects
+Gradient accents
+Professional dark theme
+🏗️ KOMPONENTLAR VA FUNKSIYALAR
+1. Header (Sticky Navigation)
+Logo (TexnoAI)
+Navigation menu: Bosh sahifa, Biz haqimizda, Xizmatlar, Portfolio, Blog, Demolar, FAQ, Aloqa
+Smooth scroll to sections
+Mobile responsive hamburger menu
+Sticky on scroll with backdrop blur
+2. Hero Section
+Animated gradient background
+Main heading: "TexnoAI - Sun'iy Intellekt Yechimlari"
+Subheading: Gemini AI description
+CTA buttons: "Boshlaymiz" va "Portfolio"
+Floating animation effects
+3. About Section
+Company description
+Key features grid (3 columns):
+Tajriba - Professional jamoa
+Innovatsiya - Zamonaviy texnologiyalar
+Qo'llab-quvvatlash - 24/7 yordam
+Stats: Projects, Clients, Success rate
+4. Services Section
+Service cards (3x3 grid):
+Veb-sayt yaratish
+Telegram bot
+AI Chatbot
+Image generation
+Text analysis
+Automation
+Mobile apps
+AI integration
+Consulting
+Hover effects, icons, descriptions
+5. Portfolio Section
+Grid layout (3 columns)
+Portfolio cards with:
+Image
+Title
+Description
+Tags
+"Batafsil" link to detail page
+Click opens /portfolio/:id route
+LocalStorage persistence
+Initial Portfolio Items (3):
+AI Chatbot System - Telegram va web uchun
+E-commerce Platform - To'liq online magazin
+Corporate Website - Korporativ sayt
+6. Portfolio Detail Page
+Large hero image
+Full description
+Features list
+Tags
+CTA section
+Back button
+SEO meta tags
+7. Blog Section
+Grid layout (3 columns)
+Blog cards with:
+Image (AI/tech themed from Unsplash)
+Date
+Title
+Excerpt
+"Batafsil o'qish" link
+Click opens /blog/:id route
+Initial Blog Posts (3):
+"Sun'iy Intellekt Biznesni Qanday O'zgartirmoqda?"
+"Telegram Botlar: Biznes uchun Imkoniyatlar"
+"Veb-sayt Yaratishda Eng Yaxshi Amaliyotlar"
+8. Blog Detail Page
+Hero image
+Metadata (date, read time)
+Full HTML content with headings, paragraphs, lists
+Social share buttons (Facebook, Twitter, LinkedIn)
+Related posts
+Back button
+9. Testimonials Section
+Carousel/slider
+Client testimonials with:
+Name
+Company
+Rating (stars)
+Review text
+Avatar
+3 testimonials:
+Anvar Karimov - TechCorp CEO
+Nilufar Rahimova - StartUp UZ Founder
+Jasur Alimov - Digital Solutions Director
+10. AI Advisor Component
+User input field
+AI-powered recommendation engine
+Suggests relevant portfolio/blog based on interests
+Gemini AI integration
+Loading states
+11. Gemini Demos Section
+6 interactive AI demos:
+a) AI Chat Demo:
+Chat interface
+Send messages to Gemini
+Real-time responses
+Conversation history
+b) Image Generation:
+Text input
+AI generates image URL
+Display result
+Download option
+c) Text Summarization:
+Large text input
+AI summarizes
+Copy to clipboard
+d) Translation:
+Multi-language support
+Source text
+Target language selector
+Instant translation
+e) Code Generator:
+Task description
+Programming language selector
+AI generates code
+Syntax highlighting
+f) JSON Generator:
+Description input
+AI creates structured JSON
+Formatted output
+Copy button
+12. News Section
+Google Search integration
+Daily AI/tech news
+"Bugungi Yangiliklar" button
+Rate limiting (1 hour)
+LocalStorage caching
+Loading states
+13. FAQ Section
+Accordion-style
+6 common questions:
+Xizmatlar narxi?
+Qancha vaqt ketadi?
+Qo'llab-quvvatlash bormi?
+Qanday texnologiyalar?
+Portfolio ko'rish mumkinmi?
+Bepul konsultatsiya?
+Smooth expand/collapse
+14. CTA Section
+Gradient background
+"Loyihangizni Boshlaymizmi?" heading
+Description
+Contact button
+Phone, email display
+15. Contact Section
+Contact form:
+Name
+Email
+Message
+Contact info:
+Phone: +998 90 123 45 67
+Email: infotexnoai.uz
+Address: Toshkent, O'zbekiston
+Social media links
+Submit button
+16. Footer
+Logo
+About text
+Navigation links
+Social media
+Copyright
+Multi-column layout
+17. SEO Component
+Dynamic meta tags
+Open Graph tags
+Twitter Cards
+Title, description, keywords
+Image, URL management
+18. ScrollToTop
+React Router integration
+Auto scroll on route change
+🔐 ADMIN PANEL
+Access: #admin hash route
+Login Credentials:
+Admin: admin / admin123
+Editor: editor / editor123
+Session Management:
+8 hour validity
+SessionStorage
+Auto logout
+Role-based access (admin, editor)
+Admin Dashboard:
+Statistics cards:
+Total portfolio items
+Total blog posts
+Total admin users
+User info display
+Navigation to managers
+Logout button
+Modern sidebar
+Portfolio Manager:
+Add new portfolio
+Edit existing
+Delete with confirmation
+Image upload (Base64)
+Form validation
+Real-time preview
+Blog Manager:
+Add new blog post
+Edit existing
+Delete with confirmation
+Image upload
+AI-powered blog generation
+SEO fields (title, excerpt)
+Image Upload Component:
+Drag & drop
+File picker
+Preview
+Base64 encoding
+Size validation
+Format check (jpg, png, gif, webp)
+🤖 GEMINI AI INTEGRATION
+Services (geminiService.ts):
+typescript
+// Functions:
+1. generateAIResponse(prompt: string): string
+2. generateImagePrompt(description: string): string
+3. summarizeText(text: string): string
+4. translateText(text, targetLang): string
+5. generateCode(task, language): string
+6. generateJSON(description): string
+7. generateNewsArticles(): NewsArticle[]
+8. generateBlogPost(topic): BlogPost
+9. getRecommendations(userInput, portfolio, blog): Recommendation[]
+API Key:
+Environment variable: GEMINI_API_KEY
+.env.local file
+Example in .env.example
+📊 DATA STRUCTURES
+Portfolio Item:
+typescript
+interface PortfolioItem {
+  id: string;
+  title: string;
+  description: string;
+  imageUrl: string;
+  tags: string[];
+  features?: string[];
+  demoUrl?: string;
+}
+Blog Post:
+typescript
+interface BlogPost {
+  id: string;
+  title: string;
+  excerpt: string;
+  content?: string;
+  imageUrl: string;
+  date: string;
+  readTime?: string;
+  tags?: string[];
+}
+News Article:
+typescript
+interface NewsArticle {
+  id: string;
+  title: string;
+  summary: string;
+  source: string;
+  url: string;
+  publishedAt: string;
+}
+🎭 ANIMATSIYALAR
+Smooth scroll behavior
+Fade-in on load
+Hover effects (scale, color)
+Loading spinners
+Transition on route change
+Card hover lift
+Button ripple effects
+📱 RESPONSIVE DESIGN
+Breakpoints:
+Mobile: < 768px
+Tablet: 768px - 1024px
+Desktop: > 1024px
+Mobile Adaptations:
+Hamburger menu
+Stacked layouts
+Touch-friendly buttons
+Optimized images
+Simplified animations
+🔧 DEVELOPMENT
+Scripts:
+json
+{
+  "dev": "vite",
+  "build": "vite build",
+  "preview": "vite preview"
+}
+Environment:
+GEMINI_API_KEY=your_api_key_here
+Vite Config:
+React plugin
+Server: port 3000, host 0.0.0.0
+Env variable exposure
+📝 README.md
+Include:
+Project description (O'zbek + English)
+Features list
+Installation instructions
+Environment setup
+Usage guide
+Demo credentials
+Tech stack
+Screenshots placeholder
+License
+✨ KEY FEATURES
+✅ Full-stack React + TypeScript
+✅ Gemini AI integration (6 demos)
+✅ Dynamic routing (Portfolio/Blog details)
+✅ Admin panel (CRUD operations)
+✅ Session management (8h validity)
+✅ Image upload (Base64)
+✅ SEO optimized
+✅ LocalStorage persistence
+✅ Responsive design
+✅ Dark theme
+✅ Professional UI/UX
+✅ AI-powered content generation
+✅ News aggregation
+✅ Contact form
+✅ Testimonials
+✅ FAQ accordion
+✅ Smooth animations
+✅ Code syntax highlighting
+🎯 IMPLEMENTATION ORDER
+Setup project (Vite + React + TypeScript)
+Install dependencies
+Create folder structure
+Types definition
+Data files (portfolio, blog)
+Gemini service
+Layout components (Header, Footer)
+Homepage sections (Hero, About, Services, etc.)
+Portfolio + Blog detail pages
+React Router setup
+SEO component
+Admin panel (Login, Dashboard)
+Portfolio Manager
+Blog Manager
+Image Upload
+Session management
+AI Demos (6 features)
+Styling with Tailwind
+Responsive design
+Testing
+Documentation (README)
+🚀 DEPLOYMENT READY
+Production build optimization
+Environment variables
+Error boundaries
+Loading states
+Form validation
+Security (XSS protection)
+Performance optimization
+MUHIM ESLATMALAR:
+Barcha matnlar O'zbek tilida
+Professional va zamonaviy dizayn
+To'liq ishlaydigan AI funksiyalar
+Admin panel to'liq CRUD
+Mobile-friendly
+Production-ready kod
+Clean code architecture
+TypeScript strict mode
+No console errors
+Smooth user experience
+YARATISH BUYRUG'I:
+"Yuqoridagi barcha talablarga asosan TexnoAI loyihasini 0 dan yarating. Har bir komponentni to'liq funksional qiling. Barcha AI funksiyalar ishlasin. Admin panel to'liq. Dizayn professional. Kod clean va optimized. TypeScript qat'iy. README to'liq. Hech narsa qolmasin!"
+
+---
+
+## 📋 **Bu Promptni Qanday Ishlatish:**
+
+1. **Yangi chat sessiyasini oching**
+2. **Yuqoridagi promptni to'liq copy qiling**
+3. **AI ga yuboring**
+4. **AI bosqichma-bosqich loyihani yaratadi**
+
+**Yoki qisqa versiya:**
+
+TexnoAI nomli professional AI-powered biznes veb-sayti yarating:
+React 19 + TypeScript + Vite + Tailwind
+Gemini AI (6 ta demo: chat, image gen, summarize, translate, code gen, JSON gen)
+React Router (Portfolio/Blog detail pages)
+Admin panel (login: admin/admin123, CRUD, image upload, session management)
+LocalStorage data persistence
+SEO optimized, responsive, dark theme
+Komponentlar: Header, Hero, About, Services, Portfolio, Blog, News, Testimonials, AIAdvisor, GeminiDemos, FAQ, CTA, Contact, Footer
+O'zbek tilida, professional dizayn, to'liq ishlaydigan
+Package.json, vite.config.ts, README.md, .env.example
+Production-ready, clean code
